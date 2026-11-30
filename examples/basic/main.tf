@@ -32,6 +32,11 @@ module "ocean-aks-np-vng" {
   encryption_at_host                        = true
   os_disk_size_gb                           = 128
   os_disk_type                              = "Managed"
+  dynamic_volume_size = {
+    base_size                               = 50
+    resource                                = "CPU"
+    size_per_resource_unit                  = 20
+  }
   os_type                                   = "Linux"
   os_sku                                    = "Ubuntu"
   kubernetes_version                        = "1.26"

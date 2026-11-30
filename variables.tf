@@ -278,6 +278,15 @@ variable "node_names" {
   default     = null
   description = "List of node names to be rolled. Each identifier is a string. nodeNames can be null, and cannot be used together with nodePoolNames and vngIds."
 }
+variable "dynamic_volume_size" {
+  type = object({
+    base_size              = number
+    resource               = string
+    size_per_resource_unit = number
+  })
+  default     = null
+  description = "Dynamic volume size configuration for the VNG"
+}
 variable "linux_os_config" {
   type = object({
     vm_max_map_count = optional(number,null)
