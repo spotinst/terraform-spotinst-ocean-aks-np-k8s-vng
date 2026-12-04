@@ -3,9 +3,16 @@
 
 
 
+<a name="v0.21.0"></a>
+## [v0.21.0] (December 4, 2026)
+
+- feat(ocean Azure/VNG): Added support for DynamicVolumeSize Object. ([#41](https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/issues/41))
+
+
 <a name="v0.20.0"></a>
 ## [v0.20.0] (November 27, 2026)
 
+- changelog v0.20.0 ([#40](https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/issues/40))
 - feat(ocean Azure/VNG): Added support for Orientation Object. ([#39](https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/issues/39))
 
 
@@ -148,7 +155,8 @@
 - Initial commit
 
 
-[Unreleased]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.20.0...HEAD
+[Unreleased]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.21.0...HEAD
+[v0.21.0]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.20.0...v0.21.0
 [v0.20.0]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.19.0...v0.20.0
 [v0.19.0]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.18.0...v0.19.0
 [v0.18.0]: https://github.com/spotinst/terraform-spotinst-ocean-aks-np-k8s-vng/compare/v0.17.0...v0.18.0
